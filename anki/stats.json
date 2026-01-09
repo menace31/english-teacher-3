@@ -1,0 +1,10 @@
+{
+    "total_words": 1023,
+    "too_small": 4,
+    "not_english": 95,
+    "too_easy": 615,
+    "too_high": 11,
+    "already_learned": 59,
+    "too_similar": 116,
+    "succes": 123
+}
